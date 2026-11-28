@@ -1,9 +1,9 @@
 class Localctx < Formula
   desc "Local Apple Silicon codebase context engine for coding agents"
   homepage "https://localctx.apolloswave.com"
-  url "https://github.com/ApollosWave/localctx/releases/download/v4.11.9/localctx-4.11.9-macos-arm64.tar.gz"
-  version "4.11.9"
-  sha256 "72217350a1bb843e4762d9fdc030e40f37b666b46c08b76f7569ede9d123e251"
+  url "https://github.com/ApollosWave/localctx/releases/download/v4.13.0/localctx-4.13.0-macos-arm64.tar.gz"
+  version "4.13.0"
+  sha256 "f56ac20fd81efdec449aeb7c634e68a6bd4016f04d69724e11c88dbd6e80f634"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
